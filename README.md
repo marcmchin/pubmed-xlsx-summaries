@@ -5,6 +5,11 @@ This script reads PubMed links from an Excel file, fetches abstracts, estimates 
 
 ---
 
+## DISCLAIMER
+The script and README files were created using GPT-5, not myself. The script is intended for personal use to boost productivity.
+
+---
+
 ## Features
 
 - Fetches abstracts from PubMed automatically
